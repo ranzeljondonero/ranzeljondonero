@@ -2,8 +2,6 @@
 
 I build AI systems for B2B outbound: the research, data and copy work that usually takes a team, done by agents.
 
-Over the past few months I've run cold email campaigns across 10+ verticals, from staffing firms and commercial cleaners to vehicle finance brokers and federal contract winners. Every time I hit a problem I solved it by hand, I turned the fix into a tool.
-
 **What I work with:** Python · Claude Code (skills, plugins, agents) · LLM APIs · web scraping · public data APIs (USAspending, FMCSA, CQC) · Google Sheets · Instantly
 
 ---
