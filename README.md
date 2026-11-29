@@ -12,11 +12,13 @@ I build AI systems for B2B outbound: the research, data and copy work that usual
 Five skills that hand off to each other: offer → list → personalisation → copy → lead magnet. Installable in one line.
 *Used on 10,000+ real prospects. Personalised a 5,800-contact list for under $3 in API costs.*
 
-**DeepFill**: AI lead enrichment pipeline *(coming soon)*
-Scrapes and researches each company once, caches everything, caps spend, and QCs every row before it ships.
+**[DeepFill](https://github.com/ranzeljondonero/deepfill)**: AI lead enrichment pipeline
+Reads each company's website once, writes personalisation an owner would actually say, checks every value against spam and style rules, and falls back safely. Spend-capped, resumable, QC-gated.
+*Researched 3,232 contacts for $6.38, with zero hard QC failures. Runs offline in one command.*
 
-**PublicPulse**: buying signals from government data *(coming soon)*
-Turns contract awards, fleet registrations and inspection ratings into timely, local reasons to reach out.
+**[PublicPulse](https://github.com/ranzeljondonero/publicpulse)**: buying signals from government data
+Turns federal contract awards, trucking fleet growth and newly registered care homes into spam-safe first lines, matched to leads by region.
+*One live pull found 549 Ohio trucking carriers that had just added trucks.*
 
 **MagnetKit**: interactive HTML lead magnets *(coming soon)*
 Single-file guides, calculators and filterable databases to send instead of a PDF.
