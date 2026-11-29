@@ -20,8 +20,9 @@ Reads each company's website once, writes personalisation an owner would actuall
 Turns federal contract awards, trucking fleet growth and newly registered care homes into spam-safe first lines, matched to leads by region.
 *One live pull found 549 Ohio trucking carriers that had just added trucks.*
 
-**MagnetKit**: interactive HTML lead magnets *(coming soon)*
-Single-file guides, calculators and filterable databases to send instead of a PDF.
+**[MagnetKit](https://github.com/ranzeljondonero/magnetkit)**: interactive lead magnets from one simple file
+Write the content, get a single-file page with tabs, checklists, calculators and filterable tables to send instead of a PDF. Add `?firm=` to the link and it personalises itself.
+*👉 [Try the live demos](https://ranzeljondonero.github.io/magnetkit/), including 2,998 federal contract wins from real government data.*
 
 ---
 
